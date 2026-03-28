@@ -1,10 +1,11 @@
 import { CinematicHero } from "@/components/ui/cinematic-landing-hero";
+import { Footer } from "@/components/ui/footer";
 
 export default function Home() {
   return (
     <main className="overflow-x-hidden w-full min-h-screen">
       <CinematicHero
-        brandName="BLE-Check"
+        brandName="PRESENT"
         tagline1="Seamless check-ins,"
         tagline2="zero friction."
         cardHeading="Effortless Attendance."
@@ -18,6 +19,7 @@ export default function Home() {
         ctaHeading="Download & Go."
         ctaDescription="Experience immediate, proximity-based attendance tracking. Install our Android app and never wait in a roll-call line again."
       />
+      <Footer />
     </main>
   );
 }
